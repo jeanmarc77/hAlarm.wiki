@@ -1,7 +1,7 @@
 # How to
 ## How does it work
-hAlarm is a software application based on PHP/JS, as such it runs of top of a webserver.
-
+hAlarm is a software application based on PHP/JS, as such it runs of top of a webserver.<br>
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/hA/halarm.png)<br>
 It reads your alarm central inputs and take actions. The communcation applications aren't part of the projet. But, in the guide, i explain how recover an old centrale using an arduino, you may also use different method.
 
 hAlarm requiere soft keypad, like a tablet or a phone. Thoses ones should be placed and reachable on all entrances and serve as arming/disarming your system.
