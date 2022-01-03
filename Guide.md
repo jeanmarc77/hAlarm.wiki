@@ -6,7 +6,7 @@ You can also strengh the WAN side by using a GPRS shield on the arduino to send 
 
 Mind that the device should stay powered when armed. I bought a mini 12V to usb for that purpose also most of android devices have build-in battery.
 You will need to force the Wifi to be always active, the device should always be reachable when the application run. You can also disable all notification if you don't want to be bother.
-
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/hA/mykeypad.jpg)<br>
 ## Turn the old central using an Arduino
 
 I advice to take your times doing things, making the system can take several hours or even few days. So don't work in a rush, take the time to understand.
@@ -31,8 +31,8 @@ Now you should see clearer. Remove the old alarm card, the old battery and other
 Unplug one detector to make some test on a bench. You either have a dry contact or some resistors in it.
 It is best to use the resistor bridge to check the signal level and to see if something wrong with the detector.
 The arduino have a limited number of analog inputs. You can either connect several arduino together or you can switch using only digital ones.
-If you plan using digital, use normally close contacts and make sure to use a pull-up resistor on the inputs as the arduino can detect really low voltage. Without, it will lead to false alarm.
-
+If you plan using digital, use normally close contacts and make sure to use a pull-up resistor on the inputs as the arduino can detect really low voltage. Without, it will lead to false alarm.<br>
+![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/hA/schema.png)
 
 ## Step 6
 Do some sketchs with the arduino, test how long last a pulse. Using analogue inputs: figure out the level range from (0-1024). Mine is around 500 when high and 1000 low.
