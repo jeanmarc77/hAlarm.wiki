@@ -5,7 +5,7 @@ Since the application rely on LAN network this one is the weakest part of the sy
 You can also strengh the WAN side by using a GPRS shield on the arduino to send SMS messaging. Or use Automate for Android to do so via your Keypad (see the how-to)
 
 Mind that the device should stay powered when armed. I bought a mini 12V to usb for that purpose also most of android devices have build-in battery.
-You will need to force the Wifi to be always active, the device should always be reachable when the application run. You can also disable all notification if you don't want to be bother.
+You will need to force the Wifi to be always active, the device should always be reachable when the application run. You can also disable all notification if you don't want to be bother.<br>
 ![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/hA/mykeypad.jpg)<br>
 ## Turn the old central using an Arduino
 
