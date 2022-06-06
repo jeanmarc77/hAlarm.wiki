@@ -2,6 +2,7 @@
 [Automate for Android](https://llamalab.com/automate/), this nifty tools can turn any android into a powerfull automation device<br>
 I [share a flow](https://llamalab.com/automate/community/flows/34512) that will allow to restart the keypad if the connection is lost with hAlarm, it can also send SMS in case of alarm !<br>
 That will strengh the keypad reliabilty and avoid the need of a GSM shield<br>
+Into the flow, you need to define your keypad ident, the logger IP and link cloud messages to your Google account<br>
 
 Some android devices have some sort of energy saver app that kill apps.<br>
 Sadly they disable Automate/Google services running in background and didn't allow to do his job if it dosen't run in foreground.<br>
