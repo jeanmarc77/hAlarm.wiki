@@ -85,7 +85,7 @@ if (client.connected()) {  <br>
 The configuration of tamper action is available in config/tamper.php.
 
 ## Automate
-<a href='https://llamalab.com/automate/'>Automate for Android</a>, is a nifty tool that can turn any android into a powerfull automation device
-I <a href='https://llamalab.com/automate/community/flows/45326'>made a flow</a> that will allow to reconnect the keypad if the connection is lost with hAlarm for whatever reason and also send SMS in case of alarm !
+<a href='https://llamalab.com/automate/'>Automate for Android</a>, is a nifty tool that can turn any android into a powerfull automation device.
+<br>I <a href='https://llamalab.com/automate/community/flows/45326'>made a flow</a> that will allow to reconnect the keypad if the connection is lost with hAlarm for whatever reason and also send SMS in case of alarm !
 Obviously, you should have a SIM in your keypad device.
-<br>The script will awake your keypad(s) when needed. Disable all enerysaver feature on your Android device(s), set your device(s) to always on display, the cloud messages will allow them to go in sleep mode.
+<br>The script will awake your keypad(s) when needed. Disable all enerysaver feature on your Android device(s) and set your device(s) to have the display always on, the cloud messages will allow them to go in sleep mode (running the script and the hAlarm keypad webpage) .
