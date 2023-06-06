@@ -2,7 +2,7 @@
 ## How does it work
 hAlarm is a software application based on PHP/JS, as such it runs of top of a webserver.<br>
 ![](https://filedn.eu/lA1ykXBhnSe0rOKmNzxOM2H/images/hA/halarm.png)<br>
-It reads your alarm central inputs and take actions. The communcation applications aren't part of the projet. But, in the guide, i explain how recover an old centrale using an arduino, you may also use different method.
+It reads your alarm central inputs and take actions. The communcation applications aren't part of the projet. In the guide, i explain how recover an old centrale using an arduino, you may also use different method.
 
 hAlarm requiere soft keypad, like a tablet or a phone. Thoses ones should be placed and reachable on all entrances and serve as arming/disarming your system.
 
@@ -86,6 +86,6 @@ The configuration of tamper action is available in config/tamper.php.
 
 ## Automate
 <a href='https://llamalab.com/automate/'>Automate for Android</a>, is a nifty tool that can turn any android into a powerfull automation device.
-<br>I <a href='https://llamalab.com/automate/community/flows/45326'>made a flow</a> that will allow to reconnect the keypad if the connection is lost with hAlarm for whatever reason and also send SMS in case of alarm !
+It will allow to reconnect the keypad if the connection is lost with hAlarm for whatever reason and also send SMS in case of alarm !
 Obviously, you should have a SIM in your keypad device.
-<br>The script will awake your keypad(s) when needed. Disable all enerysaver feature on your Android device(s) and set your device(s) to have the display always on, the cloud messages will allow them to go in sleep mode (running the script and the hAlarm keypad webpage) .
+<br>Check Help page for more details
